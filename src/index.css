@@ -1,0 +1,57 @@
+:root {
+  --bg: #0F1117;
+  --surface: #181C27;
+  --surface2: #1F2435;
+  --surface3: #262D40;
+  --accent: #7C6FF7;
+  --accent-light: #A99CF5;
+  --teal: #4ECBA8;
+  --gold: #F0C060;
+  --red: #FF6B6B;
+  --text: #F0EEF8;
+  --text-muted: #A8A3C0;
+  --text-dim: #6B6585;
+  --border: #2E3450;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', system-ui, sans-serif;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+input {
+  font-family: inherit;
+  outline: none;
+}
