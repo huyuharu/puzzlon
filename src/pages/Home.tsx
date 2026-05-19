@@ -38,6 +38,18 @@ export default function Home() {
           <PuzzleCard key={puzzle.id} puzzle={puzzle} onClick={() => puzzle.available && navigate(puzzle.path)} />
         ))}
       </div>
+
+      <div style={{ marginTop: 48, width: '100%', maxWidth: 600, color: 'var(--text-muted)', fontSize: 13, lineHeight: 1.8 }}>
+        <h2 style={{ fontSize: 15, fontWeight: 600, color: 'var(--text)', marginBottom: 8 }}>パズロンについて</h2>
+        <p>
+          パズロンは、ブラウザで無料でプレイできる知育パズルゲームです。
+          スマホ・タブレット・PCすべてに対応しており、登録不要でそのまま遊べます。
+        </p>
+        <p style={{ marginTop: 8 }}>
+          「天秤パズル」では論理的思考力を、「立体キューブ」では空間認識力を鍛えられます。
+          初級・中級・上級とレベルが選べるので、子供から大人まで楽しめる脳トレパズルです。
+        </p>
+      </div>
     </div>
   )
 }
